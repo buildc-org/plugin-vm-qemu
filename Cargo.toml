@@ -1,6 +1,6 @@
 [package]
 name = "plugin-vm-qemu"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 rust-version = "1.88"
 publish = false
@@ -8,7 +8,7 @@ description = "The qemu backend of buildc's vm plugin"
 license = "Apache-2.0"
 
 [dependencies]
-plugin-vm-common = { git = "https://github.com/buildc-org/plugin-vm-common", rev = "4690e7cb22382d1ebcb723bf2d5448ff0ccba37f" }
+plugin-vm-common = { git = "https://github.com/buildc-org/plugin-vm-common", rev = "84b0fccf949aefcefecb11b4a7d84d3f10895399" }
 
 [lints.clippy]
 allow_attributes = "deny"
